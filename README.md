@@ -8,7 +8,7 @@ Implementations of classical and modern cryptographic algorithms in pure Python,
  
 | Project | What it is | Highlights |
 |---|---|---|
-| [**DES**](des/) | Data Encryption Standard block cipher | Full 16-round Feistel network, key schedule and S-boxes built by hand. Verified against the standard DES test vector. PKCS#7 padding, hex output, unit tests |
+| [**DES**](DES/) | Data Encryption Standard block cipher | Full 16-round Feistel network, key schedule and S-boxes built by hand. Verified against the standard DES test vector. PKCS#7 padding, hex output, unit tests |
 | [**RSA**](rsa/) | Public-key cryptography with mock applications | Miller-Rabin primality testing, Extended Euclidean Algorithm, fast modular exponentiation, SHA-256 digital signatures, a certificate authority and challenge-response authentication. Writes a step-by-step trace of every value |
 | [**Diffie-Hellman MITM**](key-exchange/) | Man-in-the-middle attack on key exchange | Shows how an attacker (Eve) sets up a separate shared key with Alice and with Bob, and why unauthenticated key exchange is unsafe |
 | [**Classical ciphers**](classical/) | Caesar, monoalphabetic substitution, Vigenère, Vernam / one-time pad | Two implementations of the substitution cipher (array and dictionary), and a documented analysis of why a flawed XOR-mod-26 Vernam variant cannot decrypt |
